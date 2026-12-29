@@ -1,13 +1,10 @@
 <a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
 
 # Hi there, I'm Nahid-Ul-Haque! 👋
-### 🚀 Full-Stack Developer | Building Enterprise SaaS & AI-Powered Digital Solutions
+### Full-Stack Developer | React.js • Next.js • TypeScript • Node.js • PostgreSQL & MongoDB
+📍 Riyadh, Saudi Arabia • Open to **Full-Stack** & **Front-End Developer** roles
 
-I am a results-driven Full-Stack Developer specializing in crafting high-performance web applications, scalable architectures, and interactive user experiences. With deep expertise in modern JavaScript/TypeScript ecosystems, I love bridging the gap between robust backend systems and pixel-perfect frontends.
-
-- 🌍 Based in Bangladesh (Open to Remote & Global opportunities, with a strong focus on Saudi Arabia's booming tech market)
-- 🧠 Currently architecting an **AI-driven Enterprise SaaS Platform** for real estate and construction sectors.
-- ✉️ Reach me at: nahidalhaque849@gmail.com ---
+I build responsive, maintainable web applications with a strong focus on **Front-End engineering (React, Next.js, TypeScript, Tailwind CSS)** and practical **Back-End systems (Node.js, Express, REST APIs, MongoDB, PostgreSQL, Prisma)**.
 
 ### 🛠️ Tech Stack & Expertise
 
@@ -60,27 +57,24 @@ I am a results-driven Full-Stack Developer specializing in crafting high-perform
 
 ---
 
-### 🏗️ Featured & Recent Projects
+## 🚀 Featured Work
+- **Ray Clinic (Booking & Portal System)** — Multi-role portals for patients, doctors, and admins with server-side slot validation in Riyadh time, built with TypeScript and Prisma. *(Add Repo & Live Demo links)*
+- **Production APIs & UI Systems** — Clean REST API integrations, role-based flows, mobile-first layouts, and Git-based team workflows.
 
-#### 🌟 1. Smart AI-Driven Real Estate & Construction SaaS Portal (In Progress)
-*A multi-tenant enterprise resource management platform designed for the construction and infrastructure industries.*
-- **Key Features:** Live project milestone tracking, multi-company isolation, granular RBAC (Role-Based Access Control), automated budget estimation, and analytical summaries.
-- **Tech Stack:** React.js, Node.js, Express.js, PostgreSQL, JWT Auth, Postman API Testing.
+---
 
-#### 🏥 2. CarePulse - Healthcare Management System
-*A comprehensive patient management and appointment scheduling platform.*
-- **Key Features:** Complex forms with validation, Twilio SMS integration for automated notifications, passkey-secured admin dashboard, and robust file management.
-- **Tech Stack:** Next.js, TypeScript, Tailwind CSS, Appwrite, Twilio, Radix UI.
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Next.js, TypeScript, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3
+- **Backend & ORM:** Node.js, Express.js, REST APIs, Prisma
+- **Databases:** PostgreSQL, MongoDB
+- **Tooling:** Git, GitHub, Postman, Linux/CLI
 
-#### 🎨 3. Imaginify - AI-Powered Image SaaS
-*An innovative platform providing advanced, cloud-based AI image manipulation services.*
-- **Key Features:** AI-driven image restoration, recoloring, generative object removal, secure Stripe payment gateway integration, and credits-based usage tracking.
-- **Tech Stack:** Next.js, TypeScript, Cloudinary AI, MongoDB, Clerk Auth, Stripe.
+---
 
-#### 💬 4. Threads Clone
-*A full-stack social media clone focused on responsive layouts and nested discussions.*
-- **Key Features:** Server-side multi-level nested replies, community creation/management, webhooks, and unified user profiles.
-- **Tech Stack:** Next.js, React, MongoDB, Clerk, Tailwind CSS.
+## 💼 Experience Snapshot
+- **Junior Web Developer** — *NexByte Technologies Ltd* (Jun 2026 – Nov 2026) · Responsive React/JS UI, REST API integration, UI bug fixes, and Node.js/Express/MongoDB backend work.
+- **Web Developer (Internship)** — *MRAM Technologies Ltd* (Sep 2022 – Dec 2022) · React interfaces & Node.js/MongoDB data integration.
+- **Web Developer (Internship)** — *Source Code Ltd.* (Feb 2022 – Jun 2022) · Dynamic React components & deadline-driven delivery.
 
 ---
 
@@ -93,5 +87,6 @@ I am a results-driven Full-Stack Developer specializing in crafting high-perform
 
 ---
 
-### 🤝 Connect with Me:
-- **LinkedIn:** [linkedin.com/in/nahid-ul-haque](https://linkedin.com/in/nahid-ul-haque) - **Portfolio:** *[Nahid-Ul-Hoque](https://nahid-personal-portfolio.netlify.app/)*
+## 📫 Connect
+- **LinkedIn:** [linkedin.com/in/nahid-ul-hoque](https://www.linkedin.com/in/nahid-ul-hoque)
+- **Email:** nahidalhaque849@gmail.com
