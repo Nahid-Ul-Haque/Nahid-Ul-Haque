@@ -81,10 +81,10 @@ I build responsive, maintainable web applications with a strong focus on **Front
 ### 📊 My Live GitHub Insights
 
 <!-- STATS:START -->
-- **Total Contributions (Last 12 Months):** Loading...
-- **Current Streak:** Loading...
-- **Longest Streak:** Loading...
-- **Last Updated:** Pending
+- **Total Contributions (Last 12 Months):** 31
+- **Current Streak:** 2 days
+- **Longest Streak:** 2 days
+- **Last Updated:** 29 Dec 2026, 23:08 (Riyadh)
 <!-- STATS:END -->
 
 ---
