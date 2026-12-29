@@ -1,0 +1,37 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # প্রতিদিন UTC 00:00 (Riyadh 03:00 AM)
+  workflow_dispatch: # GitHub Actions ট্যাব থেকে ম্যানুয়ালি রান করার জন্য
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Update README stats
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USERNAME: Nahid-Ul-Haque
+        run: node scripts/update_readme_stats.mjs
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (
+            git add README.md
+            git commit -m "chore: update GitHub contribution stats"
+            git push
+          )
