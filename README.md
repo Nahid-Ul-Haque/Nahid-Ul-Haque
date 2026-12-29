@@ -80,10 +80,12 @@ I build responsive, maintainable web applications with a strong focus on **Front
 
 ### 📊 My Live GitHub Insights
 
-<p align="left">
-  <img src="https://github.com/user-attachments/assets/9d983782-ed5c-4622-8c58-692e26e6ed37" alt="Nahid's GitHub Stats" height="30" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nahid-Ul-Haque&theme=tokyonight" alt="Nahid's GitHub Streak" height="180" />
-</p>
+<!-- STATS:START -->
+- **Total Contributions (Last 12 Months):** Loading...
+- **Current Streak:** Loading...
+- **Longest Streak:** Loading...
+- **Last Updated:** Pending
+<!-- STATS:END -->
 
 ---
 
