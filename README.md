@@ -1,6 +1,6 @@
 <a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
 
-# Hi there, I'm Nahid-Ul-Haque! 👋
+# Hi there, I'm Nahidul-Hoque! 👋
 ### Full-Stack Developer | React.js • Next.js • TypeScript • Node.js • PostgreSQL & MongoDB
 📍 Riyadh, Saudi Arabia • Open to **Full-Stack** & **Front-End Developer** roles
 
