@@ -82,9 +82,9 @@ I build responsive, maintainable web applications with a strong focus on **Front
 
 <!-- STATS:START -->
 - **Total Contributions (Last 12 Months):** 37
-- **Current Streak:** 4 days
+- **Current Streak:** 0 days
 - **Longest Streak:** 4 days
-- **Last Updated:** 1 Jan 2027, 08:58 (Riyadh)
+- **Last Updated:** 2 Jan 2027, 08:29 (Riyadh)
 <!-- STATS:END -->
 
 ---
